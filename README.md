@@ -62,3 +62,4 @@ Set up one connection profile with "Use SSL" disabled only if the server is loca
 MySQL Workbench is a trademark of Oracle Corporation. Mysql Workbench Se 9 is a third-party build for Windows, and this page is independent, not affiliated with or endorsed by Oracle.
 
 <!-- m:462b27b0ea -->
+
